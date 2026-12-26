@@ -1,0 +1,337 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1070 640" width="1070" height="640" role="img">
+<rect width="100%" height="100%" rx="8" fill="#121315"/>
+<g font-family="Cascadia Mono,Consolas,Menlo,monospace" font-size="14" xml:space="preserve">
+<rect x="14.0" y="14" width="84.0" height="18" fill="#111315"/>
+<text x="14.0" y="27" fill="#74c7b8" font-weight="600" textLength="84.0"> AGENTDOCK</text>
+<rect x="98.0" y="14" width="260.4" height="18" fill="#111315"/>
+<text x="98.0" y="27" fill="#868c8c" textLength="260.4">  Universal AI Agent Management</text>
+<rect x="358.4" y="14" width="546.0" height="18" fill="#111315"/>
+<rect x="904.4" y="14" width="151.2" height="18" fill="#111315"/>
+<text x="904.4" y="27" fill="#868c8c" textLength="151.2">~\work\storefront </text>
+<rect x="14.0" y="32" width="1041.6" height="18" fill="#111315"/>
+<rect x="14.0" y="50" width="8.4" height="18" fill="#242c2e"/>
+<text x="14.0" y="63" fill="#74c7b8" textLength="8.4">▌</text>
+<rect x="22.4" y="50" width="159.6" height="18" fill="#242c2e"/>
+<text x="22.4" y="63" fill="#d6d7d2" font-weight="600" textLength="159.6">Overview           </text>
+<rect x="182.0" y="50" width="33.6" height="18" fill="#242c2e"/>
+<rect x="215.6" y="50" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="63" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="50" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="50" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="63" fill="#d6d7d2" font-weight="600" textLength="67.2">Overview</text>
+<rect x="299.6" y="50" width="756.0" height="18" fill="#111315"/>
+<rect x="14.0" y="68" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="68" width="193.2" height="18" fill="#111315"/>
+<text x="22.4" y="81" fill="#868c8c" textLength="193.2">Agents               6 </text>
+<rect x="215.6" y="68" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="81" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="68" width="831.6" height="18" fill="#111315"/>
+<rect x="14.0" y="86" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="86" width="193.2" height="18" fill="#111315"/>
+<text x="22.4" y="99" fill="#868c8c" textLength="193.2">Skills               6 </text>
+<rect x="215.6" y="86" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="99" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="86" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="86" width="8.4" height="18" fill="#111315"/>
+<text x="232.4" y="99" fill="#d6d7d2" font-weight="600" textLength="8.4">6</text>
+<rect x="240.8" y="86" width="84.0" height="18" fill="#111315"/>
+<text x="240.8" y="99" fill="#868c8c" textLength="84.0"> agents   </text>
+<rect x="324.8" y="86" width="8.4" height="18" fill="#111315"/>
+<text x="324.8" y="99" fill="#d6d7d2" font-weight="600" textLength="8.4">6</text>
+<rect x="333.2" y="86" width="84.0" height="18" fill="#111315"/>
+<text x="333.2" y="99" fill="#868c8c" textLength="84.0"> skills   </text>
+<rect x="417.2" y="86" width="8.4" height="18" fill="#111315"/>
+<text x="417.2" y="99" fill="#d6d7d2" font-weight="600" textLength="8.4">4</text>
+<rect x="425.6" y="86" width="126.0" height="18" fill="#111315"/>
+<text x="425.6" y="99" fill="#868c8c" textLength="126.0"> MCP servers   </text>
+<rect x="551.6" y="86" width="8.4" height="18" fill="#111315"/>
+<text x="551.6" y="99" fill="#d6d7d2" font-weight="600" textLength="8.4">5</text>
+<rect x="560.0" y="86" width="109.2" height="18" fill="#111315"/>
+<text x="560.0" y="99" fill="#868c8c" textLength="109.2"> providers   </text>
+<rect x="669.2" y="86" width="386.4" height="18" fill="#111315"/>
+<rect x="14.0" y="104" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="104" width="193.2" height="18" fill="#111315"/>
+<text x="22.4" y="117" fill="#868c8c" textLength="193.2">API Providers        7 </text>
+<rect x="215.6" y="104" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="117" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="104" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="104" width="8.4" height="18" fill="#111315"/>
+<text x="232.4" y="117" fill="#deb068" textLength="8.4">7</text>
+<rect x="240.8" y="104" width="462.0" height="18" fill="#111315"/>
+<text x="240.8" y="117" fill="#868c8c" textLength="462.0"> missing credentials   0 broken files   0 duplicates   </text>
+<rect x="702.8" y="104" width="16.8" height="18" fill="#111315"/>
+<text x="702.8" y="117" fill="#deb068" textLength="16.8">13</text>
+<rect x="719.6" y="104" width="159.6" height="18" fill="#111315"/>
+<text x="719.6" y="117" fill="#868c8c" textLength="159.6"> recommendations   </text>
+<rect x="879.2" y="104" width="176.4" height="18" fill="#111315"/>
+<rect x="14.0" y="122" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="122" width="193.2" height="18" fill="#111315"/>
+<text x="22.4" y="135" fill="#868c8c" textLength="193.2">Credentials         11 </text>
+<rect x="215.6" y="122" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="135" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="122" width="831.6" height="18" fill="#111315"/>
+<rect x="14.0" y="140" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="140" width="193.2" height="18" fill="#111315"/>
+<text x="22.4" y="153" fill="#868c8c" textLength="193.2">MCP Servers          7 </text>
+<rect x="215.6" y="140" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="153" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="140" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="140" width="42.0" height="18" fill="#111315"/>
+<text x="232.4" y="153" fill="#868c8c" textLength="42.0">AGENT</text>
+<rect x="274.4" y="140" width="109.2" height="18" fill="#111315"/>
+<rect x="383.6" y="140" width="58.8" height="18" fill="#111315"/>
+<text x="383.6" y="153" fill="#868c8c" textLength="58.8">VERSION</text>
+<rect x="442.4" y="140" width="16.8" height="18" fill="#111315"/>
+<rect x="459.2" y="140" width="50.4" height="18" fill="#111315"/>
+<text x="459.2" y="153" fill="#868c8c" textLength="50.4">SKILLS</text>
+<rect x="509.6" y="140" width="16.8" height="18" fill="#111315"/>
+<rect x="526.4" y="140" width="25.2" height="18" fill="#111315"/>
+<text x="526.4" y="153" fill="#868c8c" textLength="25.2">MCP</text>
+<rect x="551.6" y="140" width="16.8" height="18" fill="#111315"/>
+<rect x="568.4" y="140" width="75.6" height="18" fill="#111315"/>
+<text x="568.4" y="153" fill="#868c8c" textLength="75.6">PROVIDERS</text>
+<rect x="644.0" y="140" width="16.8" height="18" fill="#111315"/>
+<rect x="660.8" y="140" width="67.2" height="18" fill="#111315"/>
+<text x="660.8" y="153" fill="#868c8c" textLength="67.2">FINDINGS</text>
+<rect x="728.0" y="140" width="327.6" height="18" fill="#111315"/>
+<rect x="14.0" y="158" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="158" width="193.2" height="18" fill="#111315"/>
+<text x="22.4" y="171" fill="#868c8c" textLength="193.2">Connections         56 </text>
+<rect x="215.6" y="158" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="171" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="158" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="158" width="428.4" height="18" fill="#242c2e"/>
+<text x="232.4" y="171" fill="#d6d7d2" textLength="428.4">Claude Code       2.1.277  4       4    1          </text>
+<rect x="660.8" y="158" width="92.4" height="18" fill="#242c2e"/>
+<text x="660.8" y="171" fill="#deb068" textLength="92.4">5 to review</text>
+<rect x="753.2" y="158" width="294.0" height="18" fill="#242c2e"/>
+<rect x="1047.2" y="158" width="8.4" height="18" fill="#111315"/>
+<rect x="14.0" y="176" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="176" width="193.2" height="18" fill="#111315"/>
+<text x="22.4" y="189" fill="#868c8c" textLength="193.2">Configuration Files  9 </text>
+<rect x="215.6" y="176" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="189" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="176" width="436.8" height="18" fill="#111315"/>
+<text x="224.0" y="189" fill="#d6d7d2" textLength="436.8"> OpenAI Codex CLI  0.98.0   1       1    1          </text>
+<rect x="660.8" y="176" width="92.4" height="18" fill="#111315"/>
+<text x="660.8" y="189" fill="#deb068" textLength="92.4">2 to review</text>
+<rect x="753.2" y="176" width="302.4" height="18" fill="#111315"/>
+<rect x="14.0" y="194" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="194" width="193.2" height="18" fill="#111315"/>
+<text x="22.4" y="207" fill="#868c8c" textLength="193.2">Audit &amp; Diagnostics 13 </text>
+<rect x="215.6" y="194" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="207" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="194" width="436.8" height="18" fill="#111315"/>
+<text x="224.0" y="207" fill="#d6d7d2" textLength="436.8"> OpenCode          1.4.2    5       1    2          </text>
+<rect x="660.8" y="194" width="92.4" height="18" fill="#111315"/>
+<text x="660.8" y="207" fill="#deb068" textLength="92.4">3 to review</text>
+<rect x="753.2" y="194" width="302.4" height="18" fill="#111315"/>
+<rect x="14.0" y="212" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="212" width="193.2" height="18" fill="#111315"/>
+<text x="22.4" y="225" fill="#868c8c" textLength="193.2">Backup &amp; Restore       </text>
+<rect x="215.6" y="212" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="225" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="212" width="436.8" height="18" fill="#111315"/>
+<text x="224.0" y="225" fill="#d6d7d2" textLength="436.8"> Gemini CLI        0.31.0   1       1    1          </text>
+<rect x="660.8" y="212" width="92.4" height="18" fill="#111315"/>
+<text x="660.8" y="225" fill="#deb068" textLength="92.4">1 to review</text>
+<rect x="753.2" y="212" width="302.4" height="18" fill="#111315"/>
+<rect x="14.0" y="230" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="230" width="193.2" height="18" fill="#111315"/>
+<text x="22.4" y="243" fill="#868c8c" textLength="193.2">Settings               </text>
+<rect x="215.6" y="230" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="243" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="230" width="235.2" height="18" fill="#111315"/>
+<text x="224.0" y="243" fill="#d6d7d2" textLength="235.2"> Aider             0.86.1   </text>
+<rect x="459.2" y="230" width="8.4" height="18" fill="#111315"/>
+<text x="459.2" y="243" fill="#868c8c" textLength="8.4">0</text>
+<rect x="467.6" y="230" width="58.8" height="18" fill="#111315"/>
+<rect x="526.4" y="230" width="8.4" height="18" fill="#111315"/>
+<text x="526.4" y="243" fill="#868c8c" textLength="8.4">0</text>
+<rect x="534.8" y="230" width="126.0" height="18" fill="#111315"/>
+<text x="534.8" y="243" fill="#d6d7d2" textLength="126.0">    1          </text>
+<rect x="660.8" y="230" width="92.4" height="18" fill="#111315"/>
+<text x="660.8" y="243" fill="#deb068" textLength="92.4">1 to review</text>
+<rect x="753.2" y="230" width="302.4" height="18" fill="#111315"/>
+<rect x="14.0" y="248" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="248" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="261" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="248" width="302.4" height="18" fill="#111315"/>
+<text x="224.0" y="261" fill="#d6d7d2" textLength="302.4"> Goose             1.19.1   5       </text>
+<rect x="526.4" y="248" width="8.4" height="18" fill="#111315"/>
+<text x="526.4" y="261" fill="#868c8c" textLength="8.4">0</text>
+<rect x="534.8" y="248" width="126.0" height="18" fill="#111315"/>
+<text x="534.8" y="261" fill="#d6d7d2" textLength="126.0">    1          </text>
+<rect x="660.8" y="248" width="92.4" height="18" fill="#111315"/>
+<text x="660.8" y="261" fill="#deb068" textLength="92.4">1 to review</text>
+<rect x="753.2" y="248" width="302.4" height="18" fill="#111315"/>
+<rect x="14.0" y="266" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="266" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="279" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="266" width="831.6" height="18" fill="#111315"/>
+<rect x="14.0" y="284" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="284" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="297" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="284" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="284" width="126.0" height="18" fill="#111315"/>
+<text x="232.4" y="297" fill="#74c7b8" textLength="126.0">Recommendations</text>
+<rect x="358.4" y="284" width="697.2" height="18" fill="#111315"/>
+<rect x="14.0" y="302" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="302" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="315" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="302" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="302" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="315" fill="#deb068" textLength="67.2">medium  </text>
+<rect x="299.6" y="302" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="315" fill="#d6d7d2" textLength="756.0">The MCP server postgres in Claude Code: the command `pg-mcp` was not found                </text>
+<rect x="14.0" y="320" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="320" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="333" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="320" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="320" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="333" fill="#deb068" textLength="67.2">medium  </text>
+<rect x="299.6" y="320" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="333" fill="#d6d7d2" textLength="756.0">The skill draft may not load: SKILL.md does not start with a `---` frontmatter block      </text>
+<rect x="14.0" y="338" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="338" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="351" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="338" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="338" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="351" fill="#deb068" textLength="67.2">medium  </text>
+<rect x="299.6" y="338" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="351" fill="#d6d7d2" textLength="756.0">$DEEPSEEK_API_KEY is used by Aider but is not set                                         </text>
+<rect x="14.0" y="356" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="356" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="369" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="356" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="356" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="369" fill="#deb068" textLength="67.2">medium  </text>
+<rect x="299.6" y="356" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="369" fill="#d6d7d2" textLength="756.0">$GITHUB_TOKEN is used by Claude Code and OpenAI Codex CLI but is not set                  </text>
+<rect x="14.0" y="374" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="374" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="387" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="374" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="374" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="387" fill="#deb068" textLength="67.2">medium  </text>
+<rect x="299.6" y="374" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="387" fill="#d6d7d2" textLength="756.0">$GROQ_API_KEY is used by OpenCode but is not set                                          </text>
+<rect x="14.0" y="392" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="392" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="405" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="392" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="392" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="405" fill="#deb068" textLength="67.2">medium  </text>
+<rect x="299.6" y="392" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="405" fill="#d6d7d2" textLength="756.0">$OPENROUTER_API_KEY is used by OpenAI Codex CLI and OpenCode but is not set               </text>
+<rect x="14.0" y="410" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="410" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="423" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="410" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="410" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="423" fill="#deb068" textLength="67.2">medium  </text>
+<rect x="299.6" y="410" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="423" fill="#d6d7d2" textLength="756.0">$STRIPE_KEY is used by Claude Code but is not set                                         </text>
+<rect x="14.0" y="428" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="428" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="441" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="428" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="428" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="441" fill="#deb068" textLength="67.2">medium  </text>
+<rect x="299.6" y="428" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="441" fill="#d6d7d2" textLength="756.0">A secret of the MCP server gh is stored in plaintext in ~\.gemini\settings.json           </text>
+<rect x="14.0" y="446" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="446" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="459" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="446" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="446" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="459" fill="#deb068" textLength="67.2">medium  </text>
+<rect x="299.6" y="446" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="459" fill="#d6d7d2" textLength="756.0">The Anthropic key is stored in plaintext in ~\.claude\settings.json                       </text>
+<rect x="14.0" y="464" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="464" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="477" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="464" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="464" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="477" fill="#868c8c" textLength="67.2">low     </text>
+<rect x="299.6" y="464" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="477" fill="#d6d7d2" textLength="756.0">The skill code-review is not connected to OpenAI Codex CLI and Gemini CLI                 </text>
+<rect x="14.0" y="482" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="482" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="495" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="482" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="482" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="495" fill="#868c8c" textLength="67.2">low     </text>
+<rect x="299.6" y="482" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="495" fill="#d6d7d2" textLength="756.0">The skill release-notes is not connected to OpenAI Codex CLI and Gemini CLI               </text>
+<rect x="14.0" y="500" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="500" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="513" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="500" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="500" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="513" fill="#868c8c" textLength="67.2">low     </text>
+<rect x="299.6" y="500" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="513" fill="#d6d7d2" textLength="756.0">The skill sql-tuning is not connected to Claude Code                                      </text>
+<rect x="14.0" y="518" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="518" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="531" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="518" width="8.4" height="18" fill="#111315"/>
+<rect x="232.4" y="518" width="67.2" height="18" fill="#111315"/>
+<text x="232.4" y="531" fill="#868c8c" textLength="67.2">low     </text>
+<rect x="299.6" y="518" width="756.0" height="18" fill="#111315"/>
+<text x="299.6" y="531" fill="#d6d7d2" textLength="756.0">The skill pdf-forms is installed but no agent loads it                                    </text>
+<rect x="14.0" y="536" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="536" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="549" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="536" width="831.6" height="18" fill="#111315"/>
+<rect x="14.0" y="554" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="554" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="567" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="554" width="831.6" height="18" fill="#111315"/>
+<rect x="14.0" y="572" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="572" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="585" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="572" width="831.6" height="18" fill="#111315"/>
+<rect x="14.0" y="590" width="201.6" height="18" fill="#111315"/>
+<rect x="215.6" y="590" width="8.4" height="18" fill="#111315"/>
+<text x="215.6" y="603" fill="#34393c" textLength="8.4">│</text>
+<rect x="224.0" y="590" width="831.6" height="18" fill="#111315"/>
+<rect x="14.0" y="608" width="8.4" height="18" fill="#111315"/>
+<rect x="22.4" y="608" width="42.0" height="18" fill="#111315"/>
+<text x="22.4" y="621" fill="#74c7b8" textLength="42.0">Enter</text>
+<rect x="64.4" y="608" width="92.4" height="18" fill="#111315"/>
+<text x="64.4" y="621" fill="#868c8c" textLength="92.4"> actions   </text>
+<rect x="156.8" y="608" width="8.4" height="18" fill="#111315"/>
+<text x="156.8" y="621" fill="#74c7b8" textLength="8.4">?</text>
+<rect x="165.2" y="608" width="67.2" height="18" fill="#111315"/>
+<text x="165.2" y="621" fill="#868c8c" textLength="67.2"> help   </text>
+<rect x="232.4" y="608" width="25.2" height="18" fill="#111315"/>
+<text x="232.4" y="621" fill="#74c7b8" textLength="25.2">Tab</text>
+<rect x="257.6" y="608" width="92.4" height="18" fill="#111315"/>
+<text x="257.6" y="621" fill="#868c8c" textLength="92.4"> section   </text>
+<rect x="350.0" y="608" width="8.4" height="18" fill="#111315"/>
+<text x="350.0" y="621" fill="#74c7b8" textLength="8.4">/</text>
+<rect x="358.4" y="608" width="84.0" height="18" fill="#111315"/>
+<text x="358.4" y="621" fill="#868c8c" textLength="84.0"> filter   </text>
+<rect x="442.4" y="608" width="8.4" height="18" fill="#111315"/>
+<text x="442.4" y="621" fill="#74c7b8" textLength="8.4">s</text>
+<rect x="450.8" y="608" width="67.2" height="18" fill="#111315"/>
+<text x="450.8" y="621" fill="#868c8c" textLength="67.2"> sort   </text>
+<rect x="518.0" y="608" width="42.0" height="18" fill="#111315"/>
+<text x="518.0" y="621" fill="#74c7b8" textLength="42.0">Space</text>
+<rect x="560.0" y="608" width="92.4" height="18" fill="#111315"/>
+<text x="560.0" y="621" fill="#868c8c" textLength="92.4"> details   </text>
+<rect x="652.4" y="608" width="8.4" height="18" fill="#111315"/>
+<text x="652.4" y="621" fill="#74c7b8" textLength="8.4">r</text>
+<rect x="660.8" y="608" width="84.0" height="18" fill="#111315"/>
+<text x="660.8" y="621" fill="#868c8c" textLength="84.0"> rescan   </text>
+<rect x="744.8" y="608" width="8.4" height="18" fill="#111315"/>
+<text x="744.8" y="621" fill="#74c7b8" textLength="8.4">u</text>
+<rect x="753.2" y="608" width="67.2" height="18" fill="#111315"/>
+<text x="753.2" y="621" fill="#868c8c" textLength="67.2"> undo   </text>
+<rect x="820.4" y="608" width="8.4" height="18" fill="#111315"/>
+<text x="820.4" y="621" fill="#74c7b8" textLength="8.4">q</text>
+<rect x="828.8" y="608" width="67.2" height="18" fill="#111315"/>
+<text x="828.8" y="621" fill="#868c8c" textLength="67.2"> quit   </text>
+<rect x="896.0" y="608" width="159.6" height="18" fill="#111315"/>
+</g></svg>

@@ -1,0 +1,26 @@
+[package]
+name = "agentdock-backup"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+agentdock-core.workspace = true
+agentdock-config.workspace = true
+agentdock-credentials.workspace = true
+agentdock-storage.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+similar.workspace = true
+tempfile.workspace = true
+
+[dev-dependencies]
+agentdock-testing.workspace = true

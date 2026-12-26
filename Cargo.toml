@@ -1,0 +1,61 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+license = "MIT"
+description = "One terminal. Every agent. Complete control."
+
+[workspace.dependencies]
+agentdock-core = { path = "crates/core" }
+agentdock-config = { path = "crates/config" }
+agentdock-storage = { path = "crates/storage" }
+agentdock-credentials = { path = "crates/credentials" }
+agentdock-backup = { path = "crates/backup" }
+agentdock-adapters = { path = "crates/adapters" }
+agentdock-discovery = { path = "crates/discovery" }
+agentdock-skills = { path = "crates/skills" }
+agentdock-mcp = { path = "crates/mcp" }
+agentdock-providers = { path = "crates/providers" }
+agentdock-connections = { path = "crates/connections" }
+agentdock-audit = { path = "crates/audit" }
+agentdock-tui = { path = "crates/tui" }
+agentdock-testing = { path = "crates/testing" }
+
+anyhow = "1"
+clap = { version = "4.6", features = ["derive"] }
+jsonc-parser = { version = "0.34", features = ["cst", "serde"] }
+keyring = "4"
+ratatui = "0.30"
+rusqlite = { version = "0.44", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.11"
+similar = "3"
+tempfile = "3"
+toml_edit = "0.25"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+ureq = { version = "3", default-features = false, features = ["json", "rustls-no-provider", "rustls-webpki-roots"] }
+yaml-rust2 = "0.13"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
