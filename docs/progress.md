@@ -58,7 +58,7 @@ Windows 11 x86_64, Rust 1.99.1, GNU toolchain, debug build. The CI runs the same
 |---|---|
 | core | 22 |
 | config | 32 |
-| storage | 4 |
+| storage | 5 |
 | credentials | 2 |
 | adapters | 19 |
 | backup | 18 |
@@ -70,7 +70,7 @@ Windows 11 x86_64, Rust 1.99.1, GNU toolchain, debug build. The CI runs the same
 | audit | 5 |
 | tui | 22 |
 | cli, the real program | 25 |
-| **Total** | **194 passed, 0 failed** |
+| **Total** | **195 passed, 0 failed** |
 
 Checked by hand on synthetic configuration: every command group, the terminal interface in a Windows pseudo-terminal, an MCP handshake with a stand-in server, `api test` against a stand-in on the same computer, installing and updating a skill from a local Git repository, and searching a public GitHub repository for skills.
 
@@ -92,6 +92,7 @@ Not done yet:
 - `mcp disconnect` also removed the server from the project, `exec` ignored `--dry-run`, and `skills update` had to run twice to reach copies.
 - When a provider was connected to Aider, one message named the wrong variable.
 - A Git server that stopped answering blocked `skills install` forever.
+- Every start wrote to the history database, so programs started at the same moment could fail with "database is locked". The CI found this one.
 
 ## Known problems
 

@@ -86,8 +86,11 @@ impl Store {
         db.busy_timeout(std::time::Duration::from_secs(5))?;
         let version: i64 = db.query_row("PRAGMA user_version", [], |r| r.get(0))?;
         anyhow::ensure!(version <= 1, "this database was written by a newer AgentDock; please upgrade");
-        db.execute_batch(SCHEMA)?;
-        db.pragma_update(None, "user_version", 1)?;
+        // Only a new database is written to: programs that start together would
+        // otherwise wait for each other until one gives up.
+        if version < 1 {
+            db.execute_batch(&format!("BEGIN IMMEDIATE; {SCHEMA} PRAGMA user_version = 1; COMMIT;"))?;
+        }
         Ok(Store { db })
     }
 
@@ -320,5 +323,19 @@ mod tests {
         let db = Connection::open_in_memory().unwrap();
         db.pragma_update(None, "user_version", 99).unwrap();
         assert!(Store::init(db).is_err());
+    }
+
+    #[test]
+    fn programs_that_start_together_do_not_block_each_other() {
+        let dir = tempfile::tempdir().unwrap();
+        std::thread::scope(|scope| {
+            for _ in 0..8 {
+                scope.spawn(|| drop(Store::open(dir.path()).unwrap()));
+            }
+        });
+        let bytes = || std::fs::read(dir.path().join("agentdock.db")).unwrap();
+        let before = bytes();
+        assert!(Store::open(dir.path()).unwrap().operations(1).unwrap().is_empty());
+        assert!(bytes() == before, "opening the database changed it");
     }
 }
