@@ -71,7 +71,19 @@ MEDIUM · A secret of the MCP server linear is stored in plaintext in ~\.cursor\
 
 ## Install
 
-There are no published binaries and no package in any registry yet. With Rust 1.89 or newer and a C compiler, build it from source:
+Download a binary for Windows, macOS or Linux from the [releases](https://github.com/notsoravii/Agent-Dock/releases), or let a script fetch the latest one and check it. On macOS and Linux, then on Windows:
+
+```console
+$ curl -fsSLO https://raw.githubusercontent.com/notsoravii/Agent-Dock/main/scripts/install.sh
+$ AGENTDOCK_REPO=notsoravii/Agent-Dock sh install.sh
+```
+
+```powershell
+Invoke-WebRequest https://raw.githubusercontent.com/notsoravii/Agent-Dock/main/scripts/install.ps1 -OutFile install.ps1
+$env:AGENTDOCK_REPO = 'notsoravii/Agent-Dock'; powershell -ExecutionPolicy Bypass -File install.ps1
+```
+
+Or build it with Rust 1.89 or newer and a C compiler:
 
 ```console
 $ cargo install --git https://github.com/notsoravii/Agent-Dock --locked agentdock-cli

@@ -2,7 +2,7 @@
 
 What was built, in which order, why, and what has really been tested. Newest results are at the end.
 
-State on 26 December 2026: version 0.1.0, source published, no release yet.
+State on 26 December 2026: version 0.1.0.
 
 ## Phase 1: research
 
@@ -80,7 +80,7 @@ Not done yet:
 - Any run against installed copies of the ten agents. Whether they accept what AgentDock writes is based on their documentation.
 - Storing keys and backup secrets in a real OS credential store. All runs so far used `AGENTDOCK_KEYCHAIN=off` or a store in memory.
 - `api test` with a real provider and a real key.
-- A release. The release workflow and the install scripts have not run against a real one.
+- The install scripts have run only against a stand-in for a release.
 
 ## Bugs found and fixed
 

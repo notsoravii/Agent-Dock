@@ -1,8 +1,10 @@
 # Installation
 
-There are no published binaries and no package in any registry (crates.io, Homebrew, winget and so on) yet. For now, build AgentDock from source.
+Use a [released binary](#release-binaries) or build AgentDock from source. There is no package in any registry (crates.io, Homebrew, winget and so on) yet.
 
 ## Requirements
+
+To build it:
 
 - Rust 1.89 or newer, with Cargo
 - A C compiler, for the bundled SQLite and the cryptography library (`gcc`, `clang` or Microsoft's build tools, matching your Rust toolchain)
@@ -62,15 +64,15 @@ To test the credential store, `doctor` stores the word `probe`, reads it back an
 | Windows, x86_64 | built and tested on every push (MSVC); used by hand on Windows 11 (GNU toolchain) |
 | macOS, Apple silicon | built and tested on every push; not used by hand yet |
 | Linux, x86_64 | built and tested on every push; not used by hand yet |
-| macOS, x86_64, and Linux, aarch64 | built only when a version is released, so not yet |
+| macOS, x86_64, and Linux, aarch64 | built and tested for each release; not used by hand yet |
 
 The tests use synthetic configuration. Whether the installed agents accept what AgentDock writes is based on their documentation.
 
 ## Release binaries
 
-**No version has been released yet, so there is nothing to download.** When a version tag such as `v0.1.0` is pushed, a workflow tests and builds binaries for Windows x86_64, macOS x86_64 and aarch64, and Linux x86_64 and aarch64, and publishes them with their checksums.
+Each [release](https://github.com/notsoravii/Agent-Dock/releases) has binaries for Windows x86_64, macOS x86_64 and aarch64, and Linux x86_64 and aarch64, with their checksums. They are not signed, so Windows and macOS may warn about a file that you downloaded with a browser.
 
-From then on these scripts install the latest release without compiling. They check the checksum first:
+These scripts install the latest release and check its checksum first:
 
 ```console
 $ curl -fsSLO https://raw.githubusercontent.com/notsoravii/Agent-Dock/main/scripts/install.sh
