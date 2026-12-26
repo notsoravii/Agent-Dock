@@ -39,7 +39,7 @@ fn assert_no_leak(dir: &Path) {
 
 #[test]
 fn a_change_is_backed_up_recorded_and_reversible() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let path = lab.s.windsurf_dir().join("mcp_config.json");
     let before = lab.s.read(&path);
     assert!(before.contains(FAKE_KEY));
@@ -96,7 +96,7 @@ fn without_a_credential_store_secrets_come_from_the_current_file() {
 
 #[test]
 fn a_failure_in_the_middle_undoes_everything() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let (codex, cursor) = (lab.s.home(".codex/config.toml"), lab.s.home(".cursor/mcp.json"));
     let skill = lab.s.home(".claude/skills/review");
     let before = (lab.s.read(&codex), lab.s.read(&cursor));
@@ -122,7 +122,7 @@ fn a_failure_in_the_middle_undoes_everything() {
 
 #[test]
 fn a_stale_preview_is_not_applied() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let path = lab.s.home(".cursor/mcp.json");
     let mut plan = Plan::new("mcp", "t");
     plan.edit(&path, &[Edit::set(&["a"], 1)]).unwrap();
@@ -134,7 +134,7 @@ fn a_stale_preview_is_not_applied() {
 
 #[test]
 fn new_files_are_removed_again_on_restore() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let path = lab.s.project(".cursor/mcp.json");
     let mut plan = Plan::new("mcp", "t");
     plan.edit(&path, &[Edit::set(&["mcpServers", "a"], json!({"command": "b"}))]).unwrap();
@@ -146,7 +146,7 @@ fn new_files_are_removed_again_on_restore() {
 
 #[test]
 fn removed_folders_come_back_byte_for_byte() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let skill = lab.s.home(".claude/skills/review");
     std::fs::create_dir_all(skill.join("assets")).unwrap();
     std::fs::write(skill.join("assets/logo.bin"), [0u8, 159, 146, 150]).unwrap();
@@ -167,7 +167,7 @@ fn removed_folders_come_back_byte_for_byte() {
 
 #[test]
 fn damage_is_detected_before_anything_is_restored() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let paths = [lab.s.home(".codex/config.toml")];
     let (backup, _) =
         create(&lab.ctx(), Request { kind: "manual", title: "t", paths: &paths, ..Default::default() }).unwrap();
@@ -180,7 +180,7 @@ fn damage_is_detected_before_anything_is_restored() {
 
 #[test]
 fn secrets_are_only_stored_in_plaintext_on_request() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let paths = [lab.s.windsurf_dir().join("mcp_config.json"), lab.s.home(".continue/.env")];
     let make = |include_secrets| {
         create(&lab.ctx(), Request { kind: "manual", title: "t", paths: &paths, include_secrets, ..Default::default() })
@@ -197,7 +197,7 @@ fn secrets_are_only_stored_in_plaintext_on_request() {
 
 #[test]
 fn deleting_a_backup_also_clears_its_secrets() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let paths = [lab.s.windsurf_dir().join("mcp_config.json")];
     let (backup, _) =
         create(&lab.ctx(), Request { kind: "manual", title: "t", paths: &paths, ..Default::default() }).unwrap();
@@ -245,7 +245,7 @@ fn a_linked_config_file_stays_a_link() {
 
 #[test]
 fn a_step_that_changed_nothing_needs_no_undoing() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let path = lab.s.home(".cursor/mcp.json");
     let mut plan = Plan::new("mcp", "t");
     plan.edit(&path, &[Edit::set(&["a"], 1)]).unwrap();
@@ -260,7 +260,7 @@ fn a_step_that_changed_nothing_needs_no_undoing() {
 
 #[test]
 fn what_a_backup_cannot_keep_is_said_before_removal() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let skill = lab.s.home(".claude/skills/review");
     lab.s.write(&skill.join(".git/HEAD"), "ref: refs/heads/main");
     let mut plan = Plan::new("skill", "remove");
@@ -271,7 +271,7 @@ fn what_a_backup_cannot_keep_is_said_before_removal() {
 
 #[test]
 fn broken_files_are_backed_up_and_previewed_without_secrets() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let path = lab.s.home(".codex/config.toml");
     let good = lab.s.read(&path);
     let paths = [path.clone()];
@@ -301,7 +301,7 @@ fn broken_files_are_backed_up_and_previewed_without_secrets() {
 /// A file that merely mentions our placeholder must not become undeletable.
 #[test]
 fn placeholder_text_in_a_skill_does_not_block_its_removal() {
-    let lab = lab(Box::new(MemoryStore::default()));
+    let lab = lab(Box::<MemoryStore>::default());
     let skill = lab.s.home(".claude/skills/review");
     lab.s.write(&skill.join("notes.md"), "__AGENTDOCK_SECRET_0__\n");
     let mut plan = Plan::new("skill", "remove");
@@ -358,7 +358,7 @@ fn removing_a_folder_says_which_secrets_go_with_it() {
         plan.warn_lost(&lab.ctx());
         plan.warnings
     };
-    assert!(lab(Box::new(MemoryStore::default())).is_empty());
+    assert!(lab(Box::<MemoryStore>::default()).is_empty());
     let warnings = lab(Box::new(NoStore));
     assert!(
         warnings.len() == 1 && warnings[0].contains("run.sh") && !warnings[0].contains(FAKE_KEY_BODY),
