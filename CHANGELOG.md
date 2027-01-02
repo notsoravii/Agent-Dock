@@ -2,6 +2,12 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- YAML edits now handle trailing spaces when expanding an empty section or removing its last entry. Inline comments stay in place.
+
 ## [0.1.0] - 2026-12-26
 
 First version.

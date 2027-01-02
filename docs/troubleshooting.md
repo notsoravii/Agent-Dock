@@ -44,7 +44,7 @@ Correct the file at that position, or restore an earlier version if AgentDock ch
 
 ## "cannot change … safely in this file's layout"
 
-AgentDock makes each edit twice, in the text and in the parsed data, and refuses if the results differ. This happens mostly with compact YAML such as `extensions: { a: { … } }`. Nothing was changed. Edit the file by hand, or write that section over several lines and try again.
+AgentDock makes each edit twice, in the text and in the parsed data, and refuses if the results differ. It can expand an empty YAML section such as `extensions: {}`, even with a comment or spaces at the end of the line. For a nonempty section such as `extensions: { a: { … } }`, write the entries on separate lines and try again. A refused edit leaves the file unchanged.
 
 ## "… changed while you were deciding"
 

@@ -177,6 +177,7 @@ fn render_item(value: &Value, indent: usize) -> Vec<String> {
 
 /// Rewrite the text after `key:` on one line, keeping any trailing comment.
 fn set_inline(line: &str, new_rest: &str) -> String {
+    let line = line.trim_end();
     let (_, rest) = key_of(line).expect("caller checked this is a key line");
     let head = line[..line.len() - rest.len()].trim_end();
     let comment = if rest.starts_with('#') { Some(rest) } else { rest.find(" #").map(|i| &rest[i + 1..]) };
@@ -321,6 +322,18 @@ GOOSE_MODE: "smart_approve"
         assert_eq!(out, "a: {} # note\nc: 2\n");
         let out = apply(&out, Format::Yaml, &[Edit::set(&["a", "d"], 5)]).unwrap();
         assert_eq!(out, "a: # note\n  d: 5\nc: 2\n");
+    }
+
+    #[test]
+    fn expanding_an_empty_mapping_with_trailing_spaces() {
+        let out = apply("a: {}   \nb: 2\n", Format::Yaml, &[Edit::set(&["a", "x"], 1)]).unwrap();
+        assert_eq!(out, "a:\n  x: 1\nb: 2\n");
+    }
+
+    #[test]
+    fn removing_the_last_entry_preserves_a_comment_with_trailing_spaces() {
+        let out = apply("a:   # note  \n  b: 1\n", Format::Yaml, &[Edit::remove(&["a", "b"])]).unwrap();
+        assert_eq!(out, "a: {} # note\n");
     }
 
     #[test]
